@@ -1827,14 +1827,6 @@
     "fechaIngreso": 1795990249225
   },
   {
-    "id": 1774985106642,
-    "nombre": "MATE LISTO 750 ML ",
-    "precio": 19500,
-    "foto": "https://i.postimg.cc/Zq51wtxz/99be78ff-748f-4870-b5b6-09e7a0a6c403.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false
-  },
-  {
     "id": 1774985225294,
     "nombre": "CONSOLA 400 EN 1",
     "precio": 15700,
@@ -3587,15 +3579,6 @@
     "categoria": "HOGAR",
     "suspendido": false,
     "fechaIngreso": 1795995003686
-  },
-  {
-    "id": 1793102161026,
-    "nombre": "VASO TAZA TERMICO DE 450 ML",
-    "precio": 9300,
-    "foto": "https://i.postimg.cc/J4Yq68YL/4af38178-7d48-4c3b-b541-009db047e098.jpg",
-    "categoria": "TERMOS Y VASOS",
-    "suspendido": false,
-    "fechaIngreso": 1796006894620
   },
   {
     "id": 1793102259502,
